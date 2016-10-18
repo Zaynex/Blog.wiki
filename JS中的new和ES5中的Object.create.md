@@ -92,7 +92,7 @@ var student = new Person;
 ```
 
 new 后面必须是一个构造函数，如果是一个普通函数对象构造的新对象，会被拒绝！
-但是由于Object.create()内部已经维护了构造函数
+但是由于Object.create()内部已经维护了构造函数,所以在这里可以使用，这也是它灵活之处。
 ```
 var Person = {
 	name: "",
