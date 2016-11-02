@@ -116,3 +116,16 @@ var student = Object.create(Person, {
 student.name = "nohupo";
 student.eat();
 ```
+
+### Object.create后参数要求
+与[Object.defineProperty()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty)中第二个参数传递相同
+- configurable
+当且仅当该属性的 configurable 为 true 时，该属性描述符才能够被改变，也能够被删除。默认为 false。
+- enumerable
+当且仅当该属性的 enumerable 为 true 时，该属性才能够出现在对象的枚举属性中。默认为 false。
+数据描述符同时具有以下可选键值：
+
+- value
+该属性对应的值。可以是任何有效的 JavaScript 值（数值，对象，函数等）。默认为 undefined。
+- writable
+当且仅当该属性的 writable 为 true 时，该属性才能被赋值运算符改变。默认为 false。
